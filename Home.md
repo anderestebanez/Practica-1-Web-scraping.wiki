@@ -8,7 +8,7 @@ La actividad ha sido realizada de manera individual por Ander Estebanez Centeno.
 
 
 ## Ficheros del código fuente
-* src/main.py: punto de entrada al programa. Inicia el proceso de scraping.
+* src/main.py: [SubastaBOEScraper](./SubastaBOEScraper) punto de entrada al programa. Inicia el proceso de scraping.
 * src/scraper.py: contiene la implementación de la clase SubastaBOEScraper cuyos métodos generan el conjunto de datos a partir de la web https://subastas.boe.es/.
 * download_html.py: contiene la implementación de la clase download_html.py que permite descargar los html de forma visible, o en caso de ser necesario con user_agent y proxys aleatorios.
 
